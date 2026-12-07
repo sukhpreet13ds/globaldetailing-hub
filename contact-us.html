@@ -19,7 +19,7 @@
     <nav>
         <div class="nav-container">
             <div class="logo">
-                <a href="index.html"><img src="assets/logo-paul.png" alt="The Car Wash Logo"></a>
+                <a href="index.html"><img src="assets/globalLogo.png" alt="The Car Wash Logo"></a>
             </div>
 
             <ul class="nav-links">
@@ -44,7 +44,7 @@
     <div class="side-panel" id="sidePanel">
         <div class="side-panel-header">
             <div class="side-panel-logo">
-                <img src="assets/logo-paul.png" alt="The Car Wash Logo">
+                <img src="assets/globalLogo.png" alt="The Car Wash Logo">
             </div>
             <button class="close-btn" id="closePanelBtn" aria-label="Close Menu">
                 <i class="fa-solid fa-xmark"></i>
@@ -299,8 +299,8 @@
             <div class="footer-main-row">
                 <!-- Left: Logo -->
                 <div class="footer-col footer-brand-col">
-                    <a href="#" class="footer-logo">
-                        <img src="assets/logo-paul.png" alt="The Car Wash Logo">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/footerLogo.png" alt="The Car Wash Logo">
                     </a>
                 </div>
 
@@ -351,105 +351,6 @@
             </div>
         </div>
         <!-- Global Booking Modal -->
-        <div class="booking-modal" id="bookingModal" aria-hidden="true">
-            <div class="booking-modal-overlay" id="bookingModalOverlay"></div>
-            <div class="booking-modal-container">
-                <button class="booking-modal-close" id="bookingModalClose" aria-label="Close Modal">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-                <div class="booking-modal-header">
-                    <div class="sub-heading">
-                        <span class="yellow-line"></span>
-                        <span class="sub-text">DOORSTEP CARE</span>
-                    </div>
-                    <h2 class="booking-modal-title">Book A Service</h2>
-                    <p class="booking-modal-desc">Fill out your details to schedule your car or bike detailing session.
-                    </p>
-                </div>
-                <form class="booking-modal-form" id="bookingModalForm">
-                    <!-- Full Name -->
-                    <div class="modal-form-group">
-                        <label for="modalFullName">Full Name *</label>
-                        <div class="modal-input-wrapper">
-                            <i class="fa-solid fa-user"></i>
-                            <input type="text" id="modalFullName" name="fullName" placeholder="Enter your full name"
-                                required>
-                        </div>
-                    </div>
-
-                    <!-- Email -->
-                    <div class="modal-form-group">
-                        <label for="modalEmail">Email Address *</label>
-                        <div class="modal-input-wrapper">
-                            <i class="fa-solid fa-envelope"></i>
-                            <input type="email" id="modalEmail" name="email" placeholder="Enter your email address"
-                                required>
-                        </div>
-                    </div>
-
-                    <!-- Phone Number with Country Codes -->
-                    <div class="modal-form-group">
-                        <label for="modalPhone">Phone Number *</label>
-                        <div class="modal-phone-wrapper">
-                            <select id="modalCountryCode" name="countryCode" aria-label="Country Code">
-                                <option value="+91" selected>🇮🇳 +91 (IN)</option>
-                                <option value="+1">🇺🇸 +1 (US/CA)</option>
-                                <option value="+44">🇬🇧 +44 (UK)</option>
-                                <option value="+971">🇦🇪 +971 (UAE)</option>
-                                <option value="+61">🇦🇺 +61 (AU)</option>
-                                <option value="+49">🇩🇪 +49 (DE)</option>
-                                <option value="+33">🇫🇷 +33 (FR)</option>
-                                <option value="+966">🇸🇦 +966 (SA)</option>
-                                <option value="+65">🇸🇬 +65 (SG)</option>
-                                <option value="+974">🇶🇦 +974 (QA)</option>
-                                <option value="+968">🇴🇲 +968 (OM)</option>
-                                <option value="+973">🇧🇭 +973 (BH)</option>
-                                <option value="+965">🇰🇼 +965 (KW)</option>
-                                <option value="+60">🇲🇾 +60 (MY)</option>
-                                <option value="+81">🇯🇵 +81 (JP)</option>
-                                <option value="+86">🇨🇳 +86 (CN)</option>
-                                <option value="+7">🇷🇺 +7 (RU)</option>
-                                <option value="+55">🇧🇷 +55 (BR)</option>
-                                <option value="+27">🇿🇦 +27 (ZA)</option>
-                            </select>
-                            <div class="modal-input-wrapper phone-input-inner">
-                                <i class="fa-solid fa-phone"></i>
-                                <input type="tel" id="modalPhone" name="phone" placeholder="Enter phone number"
-                                    required>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Services Dropdown -->
-                    <div class="modal-form-group">
-                        <label for="modalServiceSelect">Select Service *</label>
-                        <div class="modal-input-wrapper select-wrapper">
-                            <i class="fa-solid fa-list-check"></i>
-                            <select id="modalServiceSelect" name="service" required>
-                                <option value="" disabled selected>-- Select a Service --</option>
-                                <option value="Waterless Exterior & Interior">Waterless Exterior & Interior</option>
-                                <option value="Exterior & Interior (Pressure)">Exterior & Interior (Pressure)</option>
-                                <option value="Daily Wiping">Daily Wiping</option>
-                                <option value="Car Wash & Coating">Car Wash & Coating</option>
-                                <option value="Exterior, Interior & Underbody Wash">Exterior, Interior & Underbody Wash
-                                </option>
-                                <option value="Rubbing Compound">Rubbing Compound</option>
-                                <option value="Seat Deep Cleaning">Seat Deep Cleaning</option>
-                                <option value="Full Interior Deep Cleaning & Coating">Full Interior Deep Cleaning &
-                                    Coating</option>
-                            </select>
-                            <i class="fa-solid fa-chevron-down select-arrow"></i>
-                        </div>
-                    </div>
-
-                    <!-- Submit Button -->
-                    <button type="submit" class="btn-book modal-submit-btn">
-                        <span>SUBMIT BOOKING</span>
-                        <i class="fa-solid fa-paper-plane"></i>
-                    </button>
-                </form>
-            </div>
-        </div>
 
         <script src="script/script.js"></script>
 </body>

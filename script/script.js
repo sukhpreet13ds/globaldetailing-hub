@@ -100,39 +100,39 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const stepContents = [
         {
-            subText: "01. Cleaning",
-            title: "Car Washing Center<br>at your Door-Step!",
+            subText: "01. Detailing",
+            title: "Expert Car Care <br> Made Easy!",
             features: [
-                "Most Affordable Price",
-                "Authorised Products",
-                "Free Air Freshener<br><span class=\"feature-sub\">on every service.</span>"
+                "Interior Detailing",
+                "Exterior Cleaning",
+                "Premium Car Care for a spotless finish."
             ]
         },
         {
-            subText: "02. Washing",
-            title: "High-Pressure Foam &<br>Eco-Friendly Wash",
+            subText: "02. Polishing",
+            title: "Perfect Paint<br>Finish!",
             features: [
                 "pH Neutral Snow Foam",
                 "Underbody Water Blast",
-                "Scratch-Free Microfiber Wash"
+                "Gloss Enhancement for a brilliant shine."
             ]
         },
         {
-            subText: "03. Polishing",
-            title: "Deep Paint Restoration &<br>Gloss Enhancement",
+            subText: "03. Coating",
+            title: "Long-Lasting<br>Car Protection!",
             features: [
-                "Swirl & Scratch Reduction",
-                "High-Gloss Machine Polish",
-                "Mirror Finish Paint Shine"
+                "Ceramic Coating",
+                "Water Repellency",
+                "Paint Protection for lasting durability."
             ]
         },
         {
-            subText: "04. Coating",
-            title: "9H Graphene & Ceramic<br>Shield Protection",
+            subText: "04. Protection",
+            title: "Keep Your Car<br>Looking New!",
             features: [
-                "Hydrophobic Water Repellent",
-                "UV & Oxidation Protection",
-                "Long-Lasting Surface Defense"
+                "Paint Protection Film",
+                "Surface Protection",
+                "Premium Finish for everyday care."
             ]
         }
     ];
@@ -447,71 +447,19 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Global Reusable Booking Modal Trigger Logic
-    const bookingModal = document.getElementById('bookingModal');
-    const bookingModalOverlay = document.getElementById('bookingModalOverlay');
-    const bookingModalClose = document.getElementById('bookingModalClose');
-    const bookingModalForm = document.getElementById('bookingModalForm');
-    
-    // Select all buttons that trigger the booking modal
+    // Navigate booking buttons to the hero consultation form on index.html
     const bookingTriggers = document.querySelectorAll('.btn-book, .open-booking-modal, [data-open-modal="booking"]');
-
-    function openBookingModal() {
-        if (bookingModal) {
-            bookingModal.classList.add('open');
-            bookingModal.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden';
-        }
-    }
-
-    function closeBookingModal() {
-        if (bookingModal) {
-            bookingModal.classList.remove('open');
-            bookingModal.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
-        }
-    }
-
     bookingTriggers.forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.preventDefault();
-            openBookingModal();
-        });
-    });
-
-    if (bookingModalClose) {
-        bookingModalClose.addEventListener('click', closeBookingModal);
-    }
-
-    if (bookingModalOverlay) {
-        bookingModalOverlay.addEventListener('click', closeBookingModal);
-    }
-
-    if (bookingModal) {
-        bookingModal.addEventListener('click', (e) => {
-            if (e.target === bookingModal) {
-                closeBookingModal();
+            const heroForm = document.getElementById('hero-consultation-form');
+            if (heroForm) {
+                heroForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else {
+                window.location.href = 'index.html#hero-consultation-form';
             }
         });
-    }
-
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && bookingModal && bookingModal.classList.contains('open')) {
-            closeBookingModal();
-        }
     });
-
-    if (bookingModalForm) {
-        bookingModalForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const name = document.getElementById('modalFullName')?.value || '';
-            const service = document.getElementById('modalServiceSelect')?.value || 'service';
-            
-            alert(`Thank you, ${name}! Your booking request for "${service}" has been received. We will contact you shortly.`);
-            bookingModalForm.reset();
-            closeBookingModal();
-        });
-    }
 });
 
 

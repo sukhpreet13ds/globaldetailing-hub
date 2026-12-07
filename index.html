@@ -22,7 +22,7 @@
     <nav>
         <div class="nav-container">
             <div class="logo">
-                <a href="index.html"><img src="assets/logo-paul.png" alt="The Car Wash Logo"></a>
+                <a href="index.html"><img src="assets/globalLogo.png" alt="The Car Wash Logo"></a>
             </div>
 
             <ul class="nav-links">
@@ -49,7 +49,7 @@
     <div class="side-panel" id="sidePanel">
         <div class="side-panel-header">
             <div class="side-panel-logo">
-                <img src="assets/logo-paul.png" alt="The Car Wash Logo">
+              
             </div>
             <button class="close-btn" id="closePanelBtn" aria-label="Close Menu">
                 <i class="fa-solid fa-xmark"></i>
@@ -72,29 +72,29 @@
         <svg class="hero-bg-svg" viewBox="0 0 1000 200" preserveAspectRatio="xMidYMid meet">
             <defs>
                 <linearGradient id="outlineGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#facf0f17" stop-opacity="0.5" />
-                    <stop offset="100%" stop-color="#f3f7fcb6" stop-opacity="0.5" />
+                    <stop offset="0%" stop-color="#04585C" stop-opacity="0.5" />
+                    <stop offset="100%" stop-color="#006E73" stop-opacity="0.5" />
                 </linearGradient>
             </defs>
-            <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" class="hero-bg-svg-text">AUTO
-                CARE</text>
+            <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" class="hero-bg-svg-text">CAR
+                WASH</text>
         </svg>
 
         <div class="hero-container">
             <div class="hero-content animate__animated animate__fadeInLeft">
                 <div class="sub-heading">
                     <span class="yellow-line"></span>
-                    <span class="sub-text">The Car Wash</span>
+                    <span class="sub-text">Global <br> Detailing Hub</span>
                 </div>
                 <h1 class="main-title">
-                    Premium Door Step
-                    Car & Bike Care<br>
-                    <span class="highlight-wrapper">
+                    Premium<br>
+                    Pressure Washing at <br>
+                    <span class="title-hope">your Door-Step!</span>
+                    <!-- <span class="highlight-wrapper">
                         <span class="highlight-text" id="animatedHighlightText">GRAPHENE CERAMIC WASH</span>
                         <span class="highlight-underline" id="animatedHighlightUnderline"></span>
-                    </span>
+                    </span> -->
                 </h1>
-                <p class="starting-price">Services starting at <b>₹599</b></p>
                 <div class="hero-action">
                     <a href="#" class="btn-book hero-btn">BOOK A SERVICE</a>
                 </div>
@@ -105,7 +105,7 @@
                 <div class="appointment-card animate__animated animate__fadeInDown animate__delay-1s">
                     <div class="appointment-info">
                         <span class="title">Call and book an appointment</span>
-                        <span class="phone-number">+91 94243 73556</span>
+                        <span class="phone-number">+91 93183 08681</span>
                         <span class="timing">Monday - Saturday: 8 am - 7 pm</span>
                     </div>
                     <div class="avatar">
@@ -120,6 +120,36 @@
 
                 <!-- Car Image -->
                 <img src="assets/car-wash.png" alt="Blue Car Wash" class="car-image">
+
+                <!-- Consultation Form Card -->
+                <div class="hero-consultation-card" id="hero-consultation-form">
+                    <h3 class="consultation-title">Book your Free Consultation</h3>
+                    <p class="consultation-subtitle">Fill out the form below, and we'll arrange a consultation at a time
+                        most suitable for you.</p>
+                    <form class="hero-consultation-form" action="#" method="post">
+                        <input type="text" placeholder="*Full name..." required>
+                        <input type="tel" placeholder="*Phone..." required>
+                        <input type="email" placeholder="*Email address..." required>
+                        <select required>
+                            <option value="" disabled selected>*Select Your Car</option>
+                            <option value="hatchback">Hatchback</option>
+                            <option value="sedan">Sedan</option>
+                            <option value="suv">SUV / MUV</option>
+                            <option value="luxury">Luxury</option>
+                        </select>
+                        <div class="consultation-row">
+                            <input type="text" placeholder="*Select Date" onfocus="(this.type='date')"
+                                onblur="if(!this.value)this.type='text'" required>
+                            <input type="text" placeholder="*Select Time" onfocus="(this.type='time')"
+                                onblur="if(!this.value)this.type='text'" required>
+                            <select class="ampm-select">
+                                <option value="AM">AM</option>
+                                <option value="PM">PM</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="consultation-submit-btn">BOOK NOW</button>
+                    </form>
+                </div>
             </div>
         </div>
 
@@ -127,96 +157,102 @@
         <div class="city-banner">
             <div class="marquee-track">
                 <div class="city-list">
-                    <span>JAIPUR</span>
-                    <span>AHMEDABAD</span>
-                    <span>AURANGABAD</span>
-                    <span>BAHADURGARH</span>
-                    <span>GURUGRAM</span>
-                    <span>HYDERABAD</span>
-                    <span>JAIPUR</span>
-                    <span>DELHI</span>
-                    <span>MUMBAI</span>
-                    <span>PUNE</span>
+                    <span>KUNJPURA ROAD</span>
+                    <span>GT ROAD</span>
+                    <span>CHD CITY</span>
+                    <span>SHIVAJI COLONY</span>
+                    <span>R.K. PURAM</span>
+                    <span>MODEL TOWN</span>
+                    <span>LUDHIANA</span>
+                    <span>KHANNA</span>
+                    <span>DUGRI</span>
                 </div>
                 <div class="city-list" aria-hidden="true">
-                    <span>JAIPUR</span>
-                    <span>AHMEDABAD</span>
-                    <span>AURANGABAD</span>
-                    <span>BAHADURGARH</span>
-                    <span>GURUGRAM</span>
-                    <span>HYDERABAD</span>
-                    <span>JAIPUR</span>
-                    <span>DELHI</span>
-                    <span>MUMBAI</span>
-                    <span>PUNE</span>
+                    <span>KUNJPURA ROAD</span>
+                    <span>GT ROAD</span>
+                    <span>CHD CITY</span>
+                    <span>SHIVAJI COLONY</span>
+                    <span>R.K. PURAM</span>
+                    <span>MODEL TOWN</span>
+                    <span>LUDHIANA</span>
+                    <span>KHANNA</span>
+                    <span>DUGRI</span>
                 </div>
             </div>
         </div>
     </section>
 
 
-
     <section class="car-wash-section">
-        <!-- Top steps indicator -->
+
+        <!-- Top Steps Indicator -->
         <div class="wash-steps-wrapper animate__animated animate__fadeInUp">
             <div class="wash-step active" data-step="0">
                 <span class="step-line"></span>
                 <span class="step-num">01</span>
-                <span class="step-name">Cleaning</span>
+                <span class="step-name">Detailing</span>
             </div>
             <div class="wash-step" data-step="1">
                 <span class="step-line"></span>
                 <span class="step-num">02</span>
-                <span class="step-name">Washing</span>
+                <span class="step-name">Polishing</span>
             </div>
             <div class="wash-step" data-step="2">
                 <span class="step-line"></span>
                 <span class="step-num">03</span>
-                <span class="step-name">Polishing</span>
+                <span class="step-name">Coating</span>
             </div>
             <div class="wash-step" data-step="3">
                 <span class="step-line"></span>
                 <span class="step-num">04</span>
-                <span class="step-name">Coating</span>
+                <span class="step-name">Protection</span>
             </div>
         </div>
 
-        <!-- Main content area: Left blue box & Right car-100 image -->
+        <!-- Main Content Area -->
         <div class="car-wash-container animate__animated animate__fadeInUp">
-            <!-- Left Blue Box -->
+
+            <!-- Left Content Box -->
             <div class="car-wash-left-box">
+
                 <div class="box-sub-heading">
                     <span class="box-yellow-line"></span>
-                    <span class="box-sub-text" id="washSubText">The Car Wash</span>
+                    <span class="box-sub-text" id="washSubText">Global Detailing Hub</span>
                 </div>
 
                 <h2 class="box-title" id="washTitle">
-                    Car Washing Center<br>
-                    at your Door-Step!
+                   Expert Car Care <br> Made Easy!
                 </h2>
 
                 <ul class="box-features" id="washFeatures">
-                    <li>Most Affordable Price</li>
-                    <li>Authorised Products</li>
-                    <li>Free Air Freshener<br><span class="feature-sub">on every service.</span></li>
+                    <li>Interior Detailing</li>
+                    <li>Exterior Cleaning</li>
+                    <li>Premium Car Care for a spotless finish.
+                    </li>
                 </ul>
 
                 <div class="box-action">
-                    <a href="#" class="btn-about-us">ABOUT US</a>
+                    <a href="/about-us" class="btn-about-us">ABOUT US</a>
+
                     <a href="#review" class="feedback-link">
-                        <span class="arrow-circle"><i class="fa-solid fa-arrow-down"></i></span>
+                        <span class="arrow-circle">
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </span>
                         <div class="feedback-text">
-                            Check feedback<br>
-                            from satisfied customers
+                            Hear from our<br>
+                            happy customers
                         </div>
                     </a>
                 </div>
+
             </div>
 
             <!-- Right Image Box -->
             <div class="car-wash-right-img">
-                <img src="assets/car-100.png" alt="100% Car Protection">
+                <img src="assets/car-100.png" alt="Premium Car Detailing">
+
                 <div class="car-wash-overlay">
+
                     <div class="car-svg-wrapper">
                         <svg class="car-draw-svg" width="325" height="91" viewBox="0 0 325 91" fill="none"
                             xmlns="http://www.w3.org/2000/svg">
@@ -233,8 +269,8 @@
                             <defs>
                                 <linearGradient id="paint0_linear_4022_121" x1="161.815" y1="7" x2="161.815"
                                     y2="86.1636" gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#FACE0F" />
-                                    <stop offset="0.776042" stop-color="#FACE0F" />
+                                    <stop stop-color="#00757B" />
+                                    <stop offset="0.776042" stop-color="#00757B" />
                                 </linearGradient>
                                 <clipPath id="clip0_4022_121">
                                     <rect width="268" height="91" fill="white" transform="translate(28)" />
@@ -248,19 +284,26 @@
                             </defs>
                         </svg>
                     </div>
+
                     <div class="car-protection-counter">
-                        <span class="count-number" id="carProtectionCount">0</span><span class="count-percent">%</span>
+                        <span class="count-number" id="carProtectionCount">100</span><span
+                            class="count-percent">%</span>
                     </div>
+
                     <div class="car-protection-text">Car Protection</div>
+
                 </div>
             </div>
+
         </div>
     </section>
+
+
 
     <!-- Details Strength Feature Section -->
     <section class="details-strength-section">
         <div class="details-header animate__animated animate__fadeInUp">
-            <span class="sub-tag">THE CAR WASH</span>
+            <span class="sub-tag">Global Detailing Hub</span>
             <h2 class="section-heading">Our strength is that we focus<br>on the details</h2>
             <p class="section-subtext">Our strength is in our attention to detail, providing a meticulous car wash
                 service right at your doorstep for ultimate convenience.</p>
@@ -393,7 +436,7 @@
                 <!-- Left Stat Card -->
                 <div class="stat-badge-card">
                     <span class="stat-number">1300</span>
-                    <span class="stat-plus-icon">+</span>
+                    <img src="assets/plus.png" alt="+" class="stat-plus-img">
                     <div class="stat-label">
                         satisfied<br>
                         customers
@@ -484,8 +527,8 @@
             <div class="footer-main-row">
                 <!-- Left: Logo -->
                 <div class="footer-col footer-brand-col">
-                    <a href="#" class="footer-logo">
-                        <img src="assets/logo-paul.png" alt="The Car Wash Logo">
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/footerLogo.png" alt="The Car Wash Logo">
                     </a>
                 </div>
 
@@ -500,14 +543,13 @@
             <div class="footer-info-row">
                 <div class="info-col call-col">
                     <span class="info-label">Call us if you need any help</span>
-                    <a href="tel:+919424373556" class="info-value phone-val">+91 94243 73556</a>
+                    <a href="tel:+919424373556" class="info-value phone-val">+91 93183 08681</a>
                 </div>
 
                 <div class="info-col address-col">
                     <p class="address-text">
-                        Level 13, 2 Elizabeth St,<br>
-                        Melbourne, Victoria 3000,<br>
-                        India
+                       Shop No -06, 07, Sandhu Complex,<br>
+ Near AM PM Store, Old Sabzi Mandi Road,<br> Kalandri Gate, Karnal-132001, Haryana
                     </p>
                 </div>
 
@@ -524,7 +566,7 @@
         <!-- Bottom Copyright Sub-Footer -->
         <div class="sub-footer">
             <div class="sub-footer-container">
-                <p class="copyright-text">© 2024 The Car Wash. | All Rights Reserved.</p>
+                <p class="copyright-text">Copyright © 2026 Global Detailing Hub.  All Rights Reserved.</p>
                 <div class="footer-legal-links">
                     <a href="privacy.html">Privacy Policy</a>
                     <span class="legal-sep">|</span>
@@ -536,105 +578,6 @@
             </div>
         </div>
         <!-- Global Booking Modal -->
-        <div class="booking-modal" id="bookingModal" aria-hidden="true">
-            <div class="booking-modal-overlay" id="bookingModalOverlay"></div>
-            <div class="booking-modal-container">
-                <button class="booking-modal-close" id="bookingModalClose" aria-label="Close Modal">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-                <div class="booking-modal-header">
-                    <div class="sub-heading">
-                        <span class="yellow-line"></span>
-                        <span class="sub-text">DOORSTEP CARE</span>
-                    </div>
-                    <h2 class="booking-modal-title">Book A Service</h2>
-                    <p class="booking-modal-desc">Fill out your details to schedule your car or bike detailing session.
-                    </p>
-                </div>
-                <form class="booking-modal-form" id="bookingModalForm">
-                    <!-- Full Name -->
-                    <div class="modal-form-group">
-                        <label for="modalFullName">Full Name *</label>
-                        <div class="modal-input-wrapper">
-                            <i class="fa-solid fa-user"></i>
-                            <input type="text" id="modalFullName" name="fullName" placeholder="Enter your full name"
-                                required>
-                        </div>
-                    </div>
-
-                    <!-- Email -->
-                    <div class="modal-form-group">
-                        <label for="modalEmail">Email Address *</label>
-                        <div class="modal-input-wrapper">
-                            <i class="fa-solid fa-envelope"></i>
-                            <input type="email" id="modalEmail" name="email" placeholder="Enter your email address"
-                                required>
-                        </div>
-                    </div>
-
-                    <!-- Phone Number with Country Codes -->
-                    <div class="modal-form-group">
-                        <label for="modalPhone">Phone Number *</label>
-                        <div class="modal-phone-wrapper">
-                            <select id="modalCountryCode" name="countryCode" aria-label="Country Code">
-                                <option value="+91" selected>🇮🇳 +91 (IN)</option>
-                                <option value="+1">🇺🇸 +1 (US/CA)</option>
-                                <option value="+44">🇬🇧 +44 (UK)</option>
-                                <option value="+971">🇦🇪 +971 (UAE)</option>
-                                <option value="+61">🇦🇺 +61 (AU)</option>
-                                <option value="+49">🇩🇪 +49 (DE)</option>
-                                <option value="+33">🇫🇷 +33 (FR)</option>
-                                <option value="+966">🇸🇦 +966 (SA)</option>
-                                <option value="+65">🇸🇬 +65 (SG)</option>
-                                <option value="+974">🇶🇦 +974 (QA)</option>
-                                <option value="+968">🇴🇲 +968 (OM)</option>
-                                <option value="+973">🇧🇭 +973 (BH)</option>
-                                <option value="+965">🇰🇼 +965 (KW)</option>
-                                <option value="+60">🇲🇾 +60 (MY)</option>
-                                <option value="+81">🇯🇵 +81 (JP)</option>
-                                <option value="+86">🇨🇳 +86 (CN)</option>
-                                <option value="+7">🇷🇺 +7 (RU)</option>
-                                <option value="+55">🇧🇷 +55 (BR)</option>
-                                <option value="+27">🇿🇦 +27 (ZA)</option>
-                            </select>
-                            <div class="modal-input-wrapper phone-input-inner">
-                                <i class="fa-solid fa-phone"></i>
-                                <input type="tel" id="modalPhone" name="phone" placeholder="Enter phone number"
-                                    required>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Services Dropdown -->
-                    <div class="modal-form-group">
-                        <label for="modalServiceSelect">Select Service *</label>
-                        <div class="modal-input-wrapper select-wrapper">
-                            <i class="fa-solid fa-list-check"></i>
-                            <select id="modalServiceSelect" name="service" required>
-                                <option value="" disabled selected>-- Select a Service --</option>
-                                <option value="Waterless Exterior & Interior">Waterless Exterior & Interior</option>
-                                <option value="Exterior & Interior (Pressure)">Exterior & Interior (Pressure)</option>
-                                <option value="Daily Wiping">Daily Wiping</option>
-                                <option value="Car Wash & Coating">Car Wash & Coating</option>
-                                <option value="Exterior, Interior & Underbody Wash">Exterior, Interior & Underbody Wash
-                                </option>
-                                <option value="Rubbing Compound">Rubbing Compound</option>
-                                <option value="Seat Deep Cleaning">Seat Deep Cleaning</option>
-                                <option value="Full Interior Deep Cleaning & Coating">Full Interior Deep Cleaning &
-                                    Coating</option>
-                            </select>
-                            <i class="fa-solid fa-chevron-down select-arrow"></i>
-                        </div>
-                    </div>
-
-                    <!-- Submit Button -->
-                    <button type="submit" class="btn-book modal-submit-btn">
-                        <span>SUBMIT BOOKING</span>
-                        <i class="fa-solid fa-paper-plane"></i>
-                    </button>
-                </form>
-            </div>
-        </div>
 
         <script src="script/script.js"></script>
 </body>
